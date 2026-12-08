@@ -30,9 +30,11 @@
     <link rel="apple-touch-icon" href="/grafika/apple-touch-icon.png" />
     <!-- applies saved theme / contrast / text size before the first paint -->
     <script src="./settings-init.js"></script>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" />
+    <link rel="stylesheet" href="./fonts.css" />
     <title>Zamaż twarz lub dane na zdjęciu, dodaj znak wodny | PizuGrafika</title>
-    <script type="module" crossorigin src="/grafika/assets/index-SmopkH0B.js"></script>
-    <link rel="stylesheet" crossorigin href="/grafika/assets/index-AID13YEX.css">
+    <script type="module" crossorigin src="/grafika/assets/index-B82rHg-D.js"></script>
+    <link rel="stylesheet" crossorigin href="/grafika/assets/index-BbC8zn-k.css">
     <script type="application/ld+json" data-page-schema>{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Zasłoń fragmenty zdjęcia i dodaj znak wodny","description":"Zasłaniasz na zdjęciu to, czego nie chcesz pokazywać — twarze, tablice rejestracyjne, dane z dokumentów — i podpisujesz je znakiem wodnym. Zdjęcie zostaje na Twoim urządzeniu.","applicationCategory":"MultimediaApplication","operatingSystem":"Dowolny — działa w przeglądarce","offers":{"@type":"Offer","price":0,"priceCurrency":"PLN"},"url":"https://pizu.pl/grafika/zaslon-i-znak-wodny/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kiedy wysyłany jest raport błędu?","acceptedAnswer":{"@type":"Answer","text":"Tylko wtedy, gdy w narzędziu wystąpi błąd. Do naprawy trafia wtedy techniczny opis błędu (usługa Sentry, dane w Unii Europejskiej) — bez Twoich plików, ich nazw i adresu IP."}},{"@type":"Question","name":"Czy zasłonięty fragment da się odzyskać z zapisanego pliku?","acceptedAnswer":{"@type":"Answer","text":"Nie z samego pliku: zapisany obraz powstaje od nowa, a zasłonięte piksele zastępuje efekt. Przy tekście, np. numerach dokumentów, najpewniejsze jest zamalowanie — mocno powiększone rozmycie czy pikselizacja bywają czytelne."}},{"@type":"Question","name":"Jak dodać znak wodny na zdjęcie?","acceptedAnswer":{"@type":"Answer","text":"Wpisz tekst, wybierz wielkość, przezroczystość i położenie — albo powtórz napis ukośnie na całym zdjęciu, żeby trudniej było go usunąć."}},{"@type":"Question","name":"Czy zdjęcie trafia na serwer?","acceptedAnswer":{"@type":"Answer","text":"Nie. Zasłanianie i znak wodny są dodawane w Twojej przeglądarce."}}]}]}</script>
   </head>
   <body>
@@ -52,7 +54,7 @@
     <h2 class="mt-8 text-lg font-bold text-ink">Pytania i odpowiedzi</h2>
     <dl class="mt-2 divide-y divide-gray-200"><div class="py-3"><dt class="font-semibold text-ink">Kiedy wysyłany jest raport błędu?</dt><dd class="mt-1">Tylko wtedy, gdy w narzędziu wystąpi błąd. Do naprawy trafia wtedy techniczny opis błędu (usługa Sentry, dane w Unii Europejskiej) — bez Twoich plików, ich nazw i adresu IP.</dd></div><div class="py-3"><dt class="font-semibold text-ink">Czy zasłonięty fragment da się odzyskać z zapisanego pliku?</dt><dd class="mt-1">Nie z samego pliku: zapisany obraz powstaje od nowa, a zasłonięte piksele zastępuje efekt. Przy tekście, np. numerach dokumentów, najpewniejsze jest zamalowanie — mocno powiększone rozmycie czy pikselizacja bywają czytelne.</dd></div><div class="py-3"><dt class="font-semibold text-ink">Jak dodać znak wodny na zdjęcie?</dt><dd class="mt-1">Wpisz tekst, wybierz wielkość, przezroczystość i położenie — albo powtórz napis ukośnie na całym zdjęciu, żeby trudniej było go usunąć.</dd></div><div class="py-3"><dt class="font-semibold text-ink">Czy zdjęcie trafia na serwer?</dt><dd class="mt-1">Nie. Zasłanianie i znak wodny są dodawane w Twojej przeglądarce.</dd></div></dl>
   </section></main>
-    <pizu-footer product="PizuGrafika" version="0.8.0"></pizu-footer>
+    <pizu-footer product="PizuGrafika" version="0.9.0"></pizu-footer>
   </div>
 <!-- static-page:end --></div>
   </body>

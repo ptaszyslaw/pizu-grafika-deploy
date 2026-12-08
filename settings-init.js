@@ -14,15 +14,17 @@
       theme: ['light', 'dark', 'auto'].indexOf(value.theme) >= 0 ? value.theme : 'auto',
       contrast: ['normal', 'high'].indexOf(value.contrast) >= 0 ? value.contrast : 'normal',
       textScale: [100, 115, 130, 150].indexOf(value.textScale) >= 0 ? value.textScale : 100,
+      font: ['atkinson', 'system', 'opendyslexic'].indexOf(value.font) >= 0 ? value.font : 'atkinson',
       motion: ['system', 'reduced', 'full'].indexOf(value.motion) >= 0 ? value.motion : 'system'
     }
     if (legacy !== null) {
       try {
-        localStorage.setItem('pizu-settings', JSON.stringify(s))
+        localStorage.setItem('pizu-settings', JSON.stringify(Object.assign({}, value, s)))
         localStorage.removeItem('pizu-grafika-settings')
       } catch (e) { /* Blocked writes must not prevent applying the appearance. */ }
     }
     var root = document.documentElement
+    if (s.font !== 'atkinson') root.classList.add('font-' + s.font)
     var theme = s.theme || 'auto'
     var dark = theme === 'dark' || (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)
     if (dark) root.classList.add('dark')
